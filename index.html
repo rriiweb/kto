@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한국관광공사</title>
+  <link rel="favicon" href="favicon.ico">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="hd">
+        <div class="hd-wrap">
+          <div class="hd-left">
+            <p>이 누리집은 대한민국 공식 전자정부 누리집입니다.</p>
+          </div>
+          <div class="hd-right">
+            <div class="hd-btns">
+              <div class="hd-btn hd-minus"></div>
+              <div class="hd-btn hd-plus"></div>
+            </div>
+            <ul>
+              <li><a href="#">ENGLISH</a></li>
+              <li><a href="#">JAPANESE</a></li>
+              <li><a href="#">CHINESE</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gnb">
+        <div class="gnb-wrap">
+          <h1><a href="#"></a></h1>  <!-- 로고 -->
+          <nav>
+            <ul class="depth1">
+              <li><a href="#">정보공개</a>
+                <div class="sub">
+                  <p>정보공개</p>
+                  <ul class="depth2">
+                    <li><a href="#">정보공개제도</a>
+                      <ul class="depth3">
+                        <li><a href="#">제도 안내</a></li>
+                        <li><a href="#">정보공개 청구</a></li>
+                        <li><a href="#">비공개 대상 정보</a></li>
+                        <li><a href="#">불복구제절차</a></li>
+                        <li><a href="#">제도 안내</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">정보목록</a></li>
+                    <li><a href="#">사전정보목록</a></li>
+                    <li><a href="#">공공데이터개방</a></li>
+                    <li><a href="#">사업실명제</a></li>
+                  </ul>
+                </div>
+              </li>
+              
+              <li><a href="#">주요사업</a>
+                <div class="sub">
+                  <p>주요사업</p>
+                  <ul class="depth2">
+                    <li><a href="#">국제관광지원</a></li>
+                    <li><a href="#">국민관광지원</a></li>
+                    <li><a href="#">관광산업지원</a></li>
+                    <li><a href="#">관광콘텐츠육성</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li><a href="#">알림마당</a>
+                <div class="sub">
+                  <p>알림마당</p>
+                  <ul class="depth2">
+                    <li><a href="#">KTO 소식</a></li>
+                    <li><a href="#" class="go-link">공고</a>
+                      <ul class="depth3">
+                        <!-- !!!!!!!!!!!!!!!!!!!!!!! [TODO] !!!!!!!!!!!!!!!!!!!!!!!!!! -->
+                        <li><a href="#" class="go-link">공고/공모</a></li>
+                        <li><a href="#" class="go-link">입찰공고</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">보도자료</a></li>
+                    <li><a href="#">언론보도설명 · 정정</a></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li><a href="#">국민참여</a>
+                <div class="sub">
+                  <p>국민참여</p>
+                  <ul class="depth2">
+                    <li><a href="#">자주 묻는 질문</a></li>
+                    <li><a href="#">똑똑한 문의</a></li>
+                    <li><a href="#">똑똑한 제안</a></li>
+                    <li><a href="#">칭찬합시다</a></li>
+                    <li><a href="#">제보합니다</a>
+                      <ul class="depth3">
+                        <li><a href="#">일반민원</a></li>
+                        <li><a href="#">위반신고</a></li>
+                        <li><a href="#">예산낭비신고</a></li>
+                        <li><a href="#">익명 · 대리신고</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">적극행정</a>
+                      <ul class="depth3">
+                        <li><a href="#">개요</a></li>
+                        <li><a href="#">국민추천</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">기업성장응답센터</a></li>
+                    <li><a href="#">관광불편신고</a></li>
+                    <li><a href="#">관광정보 등록</a></li>
+                    <li><a href="#">시설개방</a>
+                      <ul class="depth3">
+                        <li><a href="#">강의실/기숙사</a></li>
+                        <li><a href="#">강당</a></li>
+                        <li><a href="#">체육시설</a></li>
+                        <li><a href="#">주차장</a></li>
+                        <li><a href="#">기타</a></li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li><a href="#">KTO경영</a>
+                <div class="sub">
+                  <p>KTO경영</p>
+                  <ul class="depth2">
+                    <li><a href="#">경영공시</a>
+                      <ul class="depth3">
+                        <li><a href="#">기관공시</a></li>
+                        <li><a href="#">ALIO공시</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">ESG경영</a>
+                      <ul class="depth3">
+                        <li><a href="#">비전 및 전략체계</a></li>
+                        <li><a href="#">ESG경영지표</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">윤리경영</a>
+                      <ul class="depth3">
+                        <li><a href="#">CEO 윤리메시지</a></li>
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">윤리경영체계</a></li>
+                        <li><a href="#">주요 추진활동</a></li>
+                        <li><a href="#">윤리경영(반부패·청렴) 소식</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">인권경영</a>
+                      <ul class="depth3">
+                        <li><a href="#">소개 및 구제절차</a></li>
+                        <li><a href="#">활동현황</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">안전경영</a>
+                      <ul class="depth3">
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">자료실</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">고객만족경영</a>
+                      <ul class="depth3">
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">고객서비스 내용</a></li>
+                        <li><a href="#">이행실적</a></li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li><a href="#">공사소개</a>
+                <div class="sub">
+                  <p>공사소개</p>
+                  <ul class="depth2">
+                    <li><a href="#">CEO 인사말</a>
+                      <ul class="depth3">
+                        <li><a href="#">역대CEO</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">경영전략</a>
+                      <ul class="depth3">
+                        <li><a href="#">가치전략체계</a></li>
+                        <li><a href="#">행동원칙</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">연혁</a></li>
+                    <li><a href="#">CI/BI소개</a>
+                      <ul class="depth3">
+                        <li><a href="#">CI</a></li>
+                        <li><a href="#">BI/캐릭터</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">조직도</a></li>
+                    <li><a href="#">오시는길</a>
+                      <ul class="depth3">
+                        <li><a href="#">본사</a></li>
+                        <li><a href="#">국내지사</a></li>
+                        <li><a href="#">해외지사</a></li>
+                        <li><a href="#">기타시설</a></li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li><a href="#">채용정보</a>
+                <div class="sub">
+                  <p>채용정보</p>
+                  <ul class="depth2">
+                    <li><a href="#">인재상</a></li>
+                    <li><a href="#">인재육성제도</a></li>
+                    <li><a href="#">복리후생 제도</a></li>
+                    <li><a href="#">채용공고</a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="gnb-btns">
+            <div class="search-area">
+              <div class="search-input">
+                <input type="search" name="search" id="search" placeholder="검색어를 입력하세요">
+                <a href="#"></a>
+              </div>
+            </div>
+            <div class="search"></div>
+            <a href="#" class="hamburger"></a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="headerbg"></div>
+
+    <main>
+      <!-- hero -->
+      <section class="hero">
+        <div class="slide-inner">
+          <div class="hero-title" data-aos="fade-down">
+            <h2>여행으로 국민을 행복하게 하고<br>관광으로 국부를 증진하는 공공기관</h2>
+          </div>
+          <div class="hero-body">
+            <div class="slide-control">
+              <button type="button" class="btn-play"></button>
+            </div>
+            <ul class="hero-depth1" data-aos="fade-up">
+              <li>
+                <a href="#">국내여행정보</a>
+                <div class="hero-depth2">
+                  <ul>
+                    <li><a href="#"><strong>대한민국<br>구석구석</strong><img src="img/hero-tour1-service1.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>VISITKOREA</strong><img src="img/hero-tour1-service2.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>두루누비</strong><img src="img/hero-tour1-service3.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>세이프<br>스테이</strong><img src="img/hero-tour1-service4.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>열린 관광<br>모두의 여행</strong><img src="img/hero-tour1-service5.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>오디</strong><img src="img/hero-tour1-service6.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>고캠핑</strong><img src="img/hero-tour1-service7.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>하이커<br>그라운드</strong><img src="img/hero-tour1-service8.png" alt="tour service"></a></li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <a href="#">관광기업지원</a>
+                <div class="hero-depth2">
+                  <ul class="tour-service-list">
+                    <li><a href="#"><strong>한국관광<br>산업포털</strong><img src="img/hero-tour2-service1.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>관광기업<br>혁신바우처</strong><img src="img/hero-tour2-service2.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>관광두레</strong><img src="img/hero-tour2-service3.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>K-MICE</strong><img src="img/hero-tour2-service4.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>근로자<br>휴가지원</strong><img src="img/hero-tour2-service5.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>관광e배움터</strong><img src="img/hero-tour2-service6.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>관광전문인력<br>포털</strong><img src="img/hero-tour2-service7.png" alt="tour service"></a></li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <a href="#">관광데이터</a>
+                <div class="hero-depth2">
+                  <ul class="tour-service-list">
+                    <li><a href="#"><strong>데이터랩</strong><img src="img/hero-tour3-service1.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>TourAPI</strong><img src="img/hero-tour3-service2.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>콘텐츠랩</strong><img src="img/hero-tour3-service3.png" alt="tour service"></a></li>
+                    <li><a href="#"><strong>포토코리아</strong><img src="img/hero-tour3-service4.png" alt="tour service"></a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+            <div class="slide-loading">
+              <span class="slide-loading-bar"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper hero-slide">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="hero-bg-color"></div>
+              <img src="img/hero-bg1.jpg" alt="hero-background" />
+            </div>
+            <div class="swiper-slide">
+              <div class="hero-bg-color"></div>
+              <img src="img/hero-bg2.jpg" alt="hero-background" />
+            </div>
+            <div class="swiper-slide">
+              <div class="hero-bg-color"></div>
+              <img src="img/hero-bg3.jpg" alt="hero-background" />
+            </div>
+          </div>
+          <div class="hero-pagination"></div>
+
+        </div>
+
+        
+      </section>
+
+      <!-- news 알림마당 -->
+      <section class="news">
+        <div class="inner">
+          <div class="news-left" data-aos="fade-down">
+            <p class="section-subtitle">알림마당</p>
+            <h2 class="section-title">
+              <span>한국관광공사의</span>
+              새로운 소식을<br>
+              만나보세요
+            </h2>
+          </div>
+          <div class="news-right" data-aos="fade-up">
+            <a href="#" class="card-wrap">
+              <div class="news-card">
+                <p class="n-category">보도자료</p>
+                <p class="n-title">지역주민이 만든 관광의 힘! 관광두레 전국대회 ‘2025 이음두레’ 개최</p>
+                <p class="n-content">지역주민이 만든 관광의 힘!관광두레 전국대회‘2025이음두레’개최-문체부·한국관광공사, 2025우수 주민사업체·관광두레PD·지자체 시상</p>
+                <p class="n-date">2025-11-19</p>
+              </div>
+            </a>
+            <a href="#" class="card-wrap">
+              <div class="news-card">
+                <p class="n-category">보도자료</p>
+                <p class="n-title">‘당신이 K-굿즈 헌터스라면? 여기로 모여라!’ 2025 대한민국 관광기념품 박람회 개막</p>
+                <p class="n-content">‘당신이K-굿즈 헌터스라면?여기로 모여라!’2025대한민국 관광기념품 박람회 개막-기념품 공모전 수상작 포함, 130여 개 기업·기관 참여로 역대 최대 규모- 문화체육관광부와 한국관광공사(이하‘공사’)는 오는21일부터23일까지3일간 서울 동대문디자인플라자(DDP)아트홀1·2관에서‘2025대한민국 관광기념품 박람회’를 개최한다.</p>
+                <p class="n-date">2025-11-19</p>
+
+              </div>
+            </a>
+            <a href="#" class="card-wrap">
+              <div class="news-card">
+                <p class="n-category">보도자료</p>
+                <p class="n-title">2025 APEC 정상회의가 '한류의 무대' 됐다</p>
+                <p class="n-content">2025 APEC정상회의가'한류의 무대'됐다- 2025 APEC개최지‘경주’글로벌 소셜데이터 분석,언급량 전년 대비20배 증가--경주 이미지'전통'에서'화사함'으로 확장- 한국관광공사(사장직무대행 서영충,이하‘공사’)는‘2025 APEC정상회의(이하’APEC정상회의')’개최와 관련한 글로벌 소셜 데이터23만여 건을 분석하여APEC정상회의 개최 전후 경주에 대한 인식 변화를 발표했다.</p>
+                <p class="n-date">2025-11-18</p>
+              </div>
+            </a>
+            <div class="card-wrap banner">
+              <div class="swiper news-slide">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <a href="https://www.youtube.com/channel/UC2MDW7cjUSt7_Q2F7Cg2Iaw/featured?view_as=subscriber" target="_blank">
+                      <img src="img/news-banner.png" alt="뉴스 슬라이드1">
+                    </a>
+                  </div>
+                </div>
+                <div class="news-slide-control">
+                  <div class="sw-button swiper-btn-prev"></div>
+                  <div class="swiper-pagination">
+                    <span class="swiper-pagination-current"></span> /
+                    <span class="swiper-pagination-total"></span>
+                  </div>
+                  <div class="n-slide-btn"></div>
+                  <div class="sw-button swiper-btn-next"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- business 주요사업 -->
+      <section class="business">
+        <div class="inner">
+          <div class="b-top" data-aos="fade-down">
+            <p class="section-subtitle">주요사업</p>
+            <h2 class="section-title">
+              국가경제 발전과 국민복지 증진을 위해<br>
+              다양한 사업을 추진합니다
+            </h2>
+          </div>
+          <div class="b-bottom" data-aos="fade-up">
+            <div class="b-card">
+              <p class="b-title-v">국제관광지원</p>
+              <p class="b-title-h">국제관광지원</p>
+              <p class="b-content">인바운드 미래성장으로 세계인이 찾는 관광대국 실현을 위해 노력합니다.</p>
+              <a href="#" class="b-btn"></a>
+            </div>
+            <div class="b-card">
+              <p class="b-title-v">국민관광지원</p>
+              <p class="b-title-h">국민관광지원</p>
+              <p class="b-content">국내여행 활성화를 통한 국민의 삶의 질 향상 및 지역경제 발전을 위해 노력합니다.</p>
+              <a href="#" class="b-btn"></a>
+            </div>
+            <div class="b-card">
+              <p class="b-title-v">관광산업지원</p>
+              <p class="b-title-h">관광산업지원</p>
+              <p class="b-content">관광 생태계의 혁신과 성장을 지원함으로써 관광산업의 발전을 위해 노력합니다.</p>
+              <a href="#" class="b-btn"></a>
+            </div>
+            <div class="b-card">
+              <p class="b-title-v">관광콘텐츠육성</p>
+              <p class="b-title-h">관광콘텐츠육성</p>
+              <p class="b-content">다양하고 매력적인 관광콘텐츠 발굴과 육성을 통한 행복한 한국관광 실현을 위해 노력합니다.</p>
+              <a href="#" class="b-btn"></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- kto 공사참여 -->
+      <section class="kto">
+        <div class="inner">
+          <div class="kto-left" data-aos="fade-down">
+            <p class="section-subtitle">공사 참여</p>
+            <h2 class="section-title">
+              국민에게 신뢰받는<br>
+              관광 선도기관
+            </h2>
+            <a href="#" class="k-btn"><p>조직도/직원검색</p></a>
+          </div>
+          <div class="kto-right" data-aos="fade-up">
+            <div class="k-card">
+              <div class="k-title">
+                <p>윤리·인권 경영</p>
+                <p>클린 케이티오<span>(Clean KTO)</span></p>
+              </div>
+              <div class="k-content">관광산업의 Total Service Provider로써 한국관광의 새로운 성장을 구현하고 있습니다.</div>
+              <div class="go">
+                <a href="#"><span>윤리 경영</span></a>
+                <a href="#"><span>인권 경영</span></a>
+              </div>
+            </div>
+            <div class="k-card">
+              <div class="k-title"><p>KTO ESG경영</p></div>
+              <div class="k-content">한국관광공사는 ESG경영을 통해 지속가능관광을 구현하겠습니다.</div>
+              <div class="go">
+                <a href="#"><span>비전 및 전략체계</span></a>
+                <a href="#"><span>ESG경영지표</span></a>
+              </div>
+            </div>
+            <a href="#" class="k-card-s">
+              <span>똑똑한<br>문의</span>
+            </a>
+            <a href="#" class="k-card-s">
+              <span>똑똑한<br>제안</span>
+            </a>
+            <a href="#" class="k-card-s">
+              <span>관광불편<br>신고</span>
+            </a>
+            <a href="#" class="k-card-s">
+              <span>관광정보<br>등록/수정</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- related 관련사이트 -->
+      <section class="related">
+        <div class="inner">
+          <p>관련사이트</p>
+          <div class="related-slide">
+            <ul class="swiper-wrapper">
+              <li class="swiper-slide"><a href="#">NIS국정원</a></li>
+              <li class="swiper-slide"><a href="#">알리오플러스</a></li>
+              <li class="swiper-slide"><a href="#">청렴포털</a></li>
+              <li class="swiper-slide"><a href="#">안전신문고</a></li>
+              <li class="swiper-slide"><a href="#">청탁금지법 통합검색</a></li>
+              <li class="swiper-slide"><a href="#">채용비리 통합신고센터</a></li>
+              <li class="swiper-slide"><a href="#">정부24</a></li>
+              <li class="swiper-slide"><a href="#">문화포털</a></li>
+              <li class="swiper-slide"><a href="#">문화가 있는 날</a></li>
+              <li class="swiper-slide"><a href="#">중소기업기술마켓</a></li>
+            </ul>
+          </div>
+          <div class="r-slide-control">
+            <div class="r-btn-prev"></div>
+            <div class="r-btn-play"></div>
+            <div class="r-btn-next"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <!-- footer -->
+    <footer>
+      <div class="inner">
+        <div class="f-kto">
+          <div class="f-menu">
+            <img src="img/logo-g.svg" alt="한국관광공사 로고">
+            <nav>
+              <ul>
+                <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+                <li><a href="#">저작권 보호정책</a></li>
+                <li><a href="#">영상정보처리기기 운영관리방침</a></li>
+                <li><a href="#">전자우편 무단수집거부</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="f-address">
+            <p><strong>한국관광공사</strong> 26464 강원특별자치도 원주시 세계로 10 한국관광공사 | TEL : 033-738-3000 | 통신판매업신고 : 제2022-강원원주-0381호</p>
+            <p class="copy">Copyright © 한국관광공사.. All rights reserved.</p>
+          </div>
+        </div>
+        <div class="f-family">
+          <div class="family-site">
+            <a href="#">Family Site</a>
+          </div>
+          <a href="#">
+            <img src="img/footer-acc.svg" alt="웹접근성 인증">
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="go-top"></div>
+
+    <div class="popup">
+      <div class="popup-title">
+        <p>Family site 바로가기</p>
+        <div class="close-popup-btn"></div>
+      </div>
+      <div class="popup-content">
+        <ul>
+          <li><a href="#">대한민국구석구석</a></li>
+          <li><a href="#">VISITKOREA</a></li>
+          <li><a href="#">중문골프클럽</a></li>
+          <li><a href="#">K-MICE</a></li>
+          <li><a href="#">오시아노관광단지</a></li>
+          <li><a href="#">청와대사랑채</a></li>
+          <li><a href="#">Go Camping</a></li>
+          <li><a href="#">관광전문인력포털</a></li>
+          <li><a href="#">TourAPI 4.0</a></li>
+          <li><a href="#">한국관광 데이터랩</a></li>
+          <li><a href="#">세이프스테이</a></li>
+          <li><a href="#">포토코리아</a></li>
+          <li><a href="#">투어라즈</a></li>
+          <li><a href="#">한국관광콘텐츠랩</a></li>
+          <li><a href="#">두루누비</a></li>
+          <li><a href="#">전자계약시스템</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+  <div class="popup-bg"></div>
+
+
+  <script>
+    // hero slide
+    let heroSlide = new Swiper(".hero-slide", {
+      spaceBetween: 30,
+      effect: "fade",
+      fadeEffect: {
+        crossFade: true
+      },
+      
+      speed: 6000,
+      pagination: {
+        el: ".hero-pagination",
+        clickable: true,
+      },
+      autoplay: true,
+      on: {
+        slideChange: function() {
+          updateHeroPagination(this.realIndex);
+        }
+      },
+    });
+
+    // news slide
+    let newsSlide = new Swiper(".news-slide", {
+      pagination: {
+        el: ".swiper-pagination",
+        type: "fraction",
+        formatFractionCurrent: function(num) {
+          return num.toString().padStart(2, '0');
+        },
+        formatFractionTotal: function(num) {
+          return num.toString().padStart(2, '0');
+        }
+      },
+      navigation: {
+        nextEl: ".swiper-btn-next",
+        prevEl: ".swiper-btn-prev",
+      },
+      watchOverflow: false, 
+      autoplay: true,
+    });
+
+    // related slide
+    let relatedSlide = new Swiper(".related-slide", {
+      slidesPerView: 'auto',
+      autoplay: true,
+      navigation: {
+        nextEl: ".r-btn-next",
+        prevEl: ".r-btn-prev",
+      },
+    });
+  </script>
+
+  <script>
+    AOS.init({
+      startEvent: 'DOMContentLoaded',
+      duration: 1500,
+      easing: 'ease',
+      once: true,
+    });
+  </script>
+</body>
+</html>
